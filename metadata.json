@@ -1,0 +1,8 @@
+{
+  "name": "Attendance Master",
+  "description": "A smart attendance calculator to track current percentage and plan future attendance goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

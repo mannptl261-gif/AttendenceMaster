@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F6FA" />
+    <meta name="description" content="Track your current lecture attendance, check how many classes you need or can miss, and estimate your future attendance." />
+    <meta property="og:title" content="Attendance Master" />
+    <meta property="og:description" content="Track your current lecture attendance, check how many classes you need or can miss, and estimate your future attendance." />
+    <title>Attendance Master</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('attendance-master-theme-v1');
+          var isDark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.classList.toggle('dark', isDark);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#020617' : '#F5F6FA');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
